@@ -19,4 +19,4 @@ forge 1.20.1 (47.4.10 | 47.4.18)
   不具合は多めです乗っている乗り物が爆発すると降りれなくなったりします
   乗る、飛ぶ、撃つ、降りるは出来ます
 **動作環境**
-arclight 1.20.1 1.0.6-SNAPSHOT-6de9fecのmodsファイルに入れる
+arclight 1.20.1 1.0.6-SNAPSHOT-6de9fecのmodsファイルにsuperbwarfare-0.8.9-final-mc1.20.1-6effe4385-allと一緒に入れる
