@@ -18,7 +18,7 @@ forge 1.20.1 (47.4.10 | 47.4.18)
   不具合は多めです乗っている乗り物が爆発すると降りれなくなったりします
   乗る、飛ぶ、撃つ、降りるは出来ます
 * **動作環境**
-arclight 1.20.1 1.0.6-SNAPSHOT-6de9fecのmodsファイルにsuperbwarfare-0.8.9-final-mc1.20.1-6effe4385-allと一緒に入れる
+arclight 1.20.1 1.0.6-SNAPSHOT-6de9fecのmodsファイルに[superbwarfare mod](https://www.curseforge.com/minecraft/mc-mods/superb-warfare)と一緒に導入(superbwarfare-0.8.9-final-mc1.20.1-6effe4385-allは動作確認済み)
 
 # CreateSeatFix-1.0.jar 場所 [Releases/1.20.1/plugin(arclight)/CreateSeatFix-1.0](https://github.com/FNGOSKOUX/my-mod/blob/main/Releases/1.20.1/plugin%20(arclight)/CreateSeatFix-1.0.jar)
 
